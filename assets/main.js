@@ -52,7 +52,7 @@ const translations = {
       "Descubre lo que hemos creado. ¡Inspírate y crea la tuya!",
     exploreRepo: "Explorar el Repositorio Completo",
     addAppNote:
-      "Para añadir tu aplicación, utiliza el formulario oficial disponible en el grupo de Telegram.",
+      "Para añadir tu recurso educativo digital al repositorio, envía su enlace al <a href=\"https://t.me/IAEducativa_bot\" target=\"_blank\" class=\"font-semibold text-blue-600 dark:text-blue-400 hover:underline\">Bot de IA Educativa</a> de Telegram.",
     resourcesTitle: "Recursos y Guías",
     resourcesSubtitle:
       "Enlaces clave para empezar y profundizar en el Vibe Coding.",
@@ -132,7 +132,7 @@ const translations = {
       "Descobreix el que hem creat. Inspira't i crea la teva!",
     exploreRepo: "Explorar el Repositori Complet",
     addAppNote:
-      "Per afegir la teva aplicació, utilitza el formulari oficial disponible al grup de Telegram.",
+      "Per afegir el teu recurs educatiu digital al repositori, envia'n l'enllaç al <a href=\"https://t.me/IAEducativa_bot\" target=\"_blank\" class=\"font-semibold text-blue-600 dark:text-blue-400 hover:underline\">Bot de IA Educativa</a> de Telegram.",
     resourcesTitle: "Recursos i Guies",
     resourcesSubtitle:
       "Enllaços clau per començar i aprofundir en el Vibe Coding.",
@@ -213,7 +213,7 @@ const translations = {
       "Descubre o que creamos. Inspírate e crea a túa!",
     exploreRepo: "Explorar o Repositorio Completo",
     addAppNote:
-      "Para engadir a túa aplicación, utiliza o formulario oficial dispoñible no grupo de Telegram.",
+      "Para engadir o teu recurso educativo dixital ao repositorio, envía a súa ligazón ao <a href=\"https://t.me/IAEducativa_bot\" target=\"_blank\" class=\"font-semibold text-blue-600 dark:text-blue-400 hover:underline\">Bot de IA Educativa</a> de Telegram.",
     resourcesTitle: "Recursos e Guías",
     resourcesSubtitle:
       "Ligazóns clave para comezar e profundar no Vibe Coding.",
@@ -293,7 +293,7 @@ const translations = {
       "Ezagutu zer sortu dugun. Inspiratu zaitez eta sortu zurea!",
     exploreRepo: "Arakatu Repositorio Osoa",
     addAppNote:
-      "Zure aplikazioa gehitzeko, erabili Telegram taldean eskuragarri dagoen formulario ofiziala.",
+      "Zure hezkuntza-baliabide digitala biltegira gehitzeko, bidali haren esteka Telegrameko <a href=\"https://t.me/IAEducativa_bot\" target=\"_blank\" class=\"font-semibold text-blue-600 dark:text-blue-400 hover:underline\">Bot de IA Educativa</a>-ari.",
     resourcesTitle: "Baliabideak eta Gidak",
     resourcesSubtitle:
       "Vibe Coding-en hasteko eta sakontzeko funtsezko estekak.",
@@ -371,7 +371,7 @@ const translations = {
       "Discover what we've created. Get inspired and create your own!",
     exploreRepo: "Explore the Full Repository",
     addAppNote:
-      "To add your application, use the official form available in the Telegram group.",
+      "To add your digital educational resource to the repository, send its link to the <a href=\"https://t.me/IAEducativa_bot\" target=\"_blank\" class=\"font-semibold text-blue-600 dark:text-blue-400 hover:underline\">Bot de IA Educativa</a> on Telegram.",
     resourcesTitle: "Resources and Guides",
     resourcesSubtitle:
       "Key links to get started and delve deeper into Vibe Coding.",
