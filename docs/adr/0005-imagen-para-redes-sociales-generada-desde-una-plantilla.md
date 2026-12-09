@@ -1,6 +1,6 @@
 # 5. Imagen para redes sociales generada desde una plantilla
 
-Fecha: 2026-12-09 · Estado: propuesto
+Fecha: 2026-12-09 · Estado: aceptado
 
 ## Contexto
 

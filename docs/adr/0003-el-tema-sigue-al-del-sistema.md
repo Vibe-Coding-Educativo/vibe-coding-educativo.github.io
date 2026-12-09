@@ -1,6 +1,6 @@
 # 3. El tema sigue al del sistema
 
-Fecha: 2026-12-09 · Estado: propuesto
+Fecha: 2026-12-09 · Estado: aceptado
 
 ## Contexto
 

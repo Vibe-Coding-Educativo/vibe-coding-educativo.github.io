@@ -1,6 +1,6 @@
 # 4. Contenido de la portada según lo que la comunidad usa hoy
 
-Fecha: 2026-12-09 · Estado: propuesto
+Fecha: 2026-12-09 · Estado: aceptado
 
 ## Contexto
 
@@ -26,12 +26,19 @@ educativo con sus cuatro pasos, el repositorio y el campus, cada semana en el
 diario, el bot, las guías y la comunidad.
 
 - «Agente NotebookLM» se sustituye por el Bot de IA Educativa.
-- «Boletín semanal» pasa a «Cada semana, en el Diario de IA Educativa», con un
-  enlace a los boletines anteriores.
+- «Boletín semanal» pasa a «Cada semana, en el Diario de IA Educativa», con
+  un botón a la semana del grupo, otro a la portada del diario y un enlace a
+  los boletines anteriores.
 - El repositorio y el campus van en dos fichas iguales, con una captura de cada
   uno.
-- Se añaden a las guías los dos artículos del blog sobre vibe coding
-  educativo, puestos al día en 2026.
+- Las guías son tres artículos del blog revisados en noviembre de 2026: la
+  guía para docentes, la elección de herramientas y cómo activar la IA. El
+  «Manual de Vibe Coding Educativo» (TiddlyWiki de labia.tiddlyhost.com) sale
+  de la portada: casi todo es de mayo a julio de 2025 (recomienda Gemini 2.5,
+  da por gratuita la publicación en ChatGPT) y lo útil está mejor contado en la
+  guía para docentes. Al revisarlas, la entrada 3521 del blog aún decía
+  «ChatGPT (activando el lienzo)», retirado el 28-05-2026; se corrigió el
+  09-12-2026, en la lista y en su infografía.
 - El enlace a los principios del conocimiento abierto va directo a
   `conocimiento-abierto.github.io`, adonde redirigía `bilateria.org/app/`.
 - Los títulos pasan a mayúscula solo inicial y se revisa el lenguaje

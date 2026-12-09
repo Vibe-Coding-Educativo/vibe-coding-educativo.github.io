@@ -83,6 +83,7 @@ const translations = {
     weekDesc:
       'Lo más destacado de la semana del grupo, con un pódcast y un vídeo hechos a partir de las conversaciones. El diario recoge, además, lo que se comparte cada día en las comunidades de IA educativa.',
     weekButton: 'Mira la última semana',
+    diaryButton: 'Abre el diario',
     oldNewsletters: 'Boletines anteriores, hasta noviembre de 2026',
     botEyebrow: 'Para quienes forman parte del grupo',
     botTitle: 'Pregunta al Bot de IA Educativa',
@@ -94,7 +95,7 @@ const translations = {
     bot3: 'Te ayuda a preparar una clase, una actividad o una rúbrica con lo compartido en los grupos.',
     bot4: 'Añade tus recursos al repositorio y te deja cambiarlos con /misrecursos.',
     guidesTitle: 'Guías para empezar',
-    guidesSubtitle: 'Artículos y manuales para dar los primeros pasos y profundizar.',
+    guidesSubtitle: 'Artículos para dar los primeros pasos y profundizar.',
     g1Title: 'Crear herramientas educativas con IA: guía para docentes',
     g1Desc:
       'Juegos, fichas interactivas o cuestionarios con Gemini, ChatGPT, Claude o Qwen, sin saber programar, y cómo compartirlos.',
@@ -104,8 +105,6 @@ const translations = {
     g3Title: 'Cómo activar la IA en recursos educativos',
     g3Desc:
       'Integrar chatbots de IA en tus materiales digitales, como Moodle, eXeLearning o Google Sites.',
-    g4Title: 'Manual de Vibe Coding Educativo',
-    g4Desc: 'Extractos de artículos sobre cómo crear aplicaciones, dónde publicarlas y más.',
     communityTitle: 'Una comunidad abierta y colaborativa',
     communitySubtitle:
       'Conectamos con otras personas apasionadas por la tecnología y la educación.',
@@ -201,6 +200,7 @@ const translations = {
     weekDesc:
       "El més destacat de la setmana del grup, amb un pòdcast i un vídeo fets a partir de les converses. El diari recull, a més, el que es comparteix cada dia a les comunitats d'IA educativa.",
     weekButton: "Mira l'última setmana",
+    diaryButton: 'Obre el diari',
     oldNewsletters: 'Butlletins anteriors, fins al novembre de 2026',
     botEyebrow: 'Per a qui forma part del grup',
     botTitle: 'Pregunta al Bot de IA Educativa',
@@ -212,7 +212,7 @@ const translations = {
     bot3: "T'ajuda a preparar una classe, una activitat o una rúbrica amb el que s'ha compartit als grups.",
     bot4: 'Afegeix els teus recursos al repositori i et deixa canviar-los amb /misrecursos.',
     guidesTitle: 'Guies per començar',
-    guidesSubtitle: "Articles i manuals, en castellà, per fer els primers passos i aprofundir-hi.",
+    guidesSubtitle: "Articles, en castellà, per fer els primers passos i aprofundir-hi.",
     g1Title: 'Crear eines educatives amb IA: guia per a docents',
     g1Desc:
       'Jocs, fitxes interactives o qüestionaris amb Gemini, ChatGPT, Claude o Qwen, sense saber programar, i com compartir-los.',
@@ -222,8 +222,6 @@ const translations = {
     g3Title: 'Com activar la IA en recursos educatius',
     g3Desc:
       "Integrar xatbots d'IA als teus materials digitals, com Moodle, eXeLearning o Google Sites.",
-    g4Title: 'Manual de Vibe Coding Educatiu',
-    g4Desc: "Fragments d'articles sobre com crear aplicacions, on publicar-les i més.",
     communityTitle: 'Una comunitat oberta i col·laborativa',
     communitySubtitle:
       "Connectem amb altres persones apassionades per la tecnologia i l'educació.",
@@ -319,6 +317,7 @@ const translations = {
     weekDesc:
       'O máis destacado da semana do grupo, cun pódcast e un vídeo feitos a partir das conversas. O diario recolle, ademais, o que se comparte cada día nas comunidades de IA educativa.',
     weekButton: 'Mira a última semana',
+    diaryButton: 'Abre o diario',
     oldNewsletters: 'Boletíns anteriores, ata novembro de 2026',
     botEyebrow: 'Para quen forma parte do grupo',
     botTitle: 'Pregúntalle ao Bot de IA Educativa',
@@ -330,7 +329,7 @@ const translations = {
     bot3: 'Axúdache a preparar unha clase, unha actividade ou unha rúbrica co compartido nos grupos.',
     bot4: 'Engade os teus recursos ao repositorio e déixache cambialos con /misrecursos.',
     guidesTitle: 'Guías para comezar',
-    guidesSubtitle: 'Artigos e manuais, en castelán, para dar os primeiros pasos e profundar.',
+    guidesSubtitle: 'Artigos, en castelán, para dar os primeiros pasos e profundar.',
     g1Title: 'Crear ferramentas educativas con IA: guía para docentes',
     g1Desc:
       'Xogos, fichas interactivas ou cuestionarios con Gemini, ChatGPT, Claude ou Qwen, sen saber programar, e como compartilos.',
@@ -340,8 +339,6 @@ const translations = {
     g3Title: 'Como activar a IA en recursos educativos',
     g3Desc:
       'Integrar chatbots de IA nos teus materiais dixitais, como Moodle, eXeLearning ou Google Sites.',
-    g4Title: 'Manual de Vibe Coding Educativo',
-    g4Desc: 'Extractos de artigos sobre como crear aplicacións, onde publicalas e máis.',
     communityTitle: 'Unha comunidade aberta e colaborativa',
     communitySubtitle:
       'Conectamos con outras persoas apaixonadas pola tecnoloxía e a educación.',
@@ -437,6 +434,7 @@ const translations = {
     weekDesc:
       'Taldearen asteko nabarmenena, elkarrizketetatik abiatuta egindako podcast eta bideo batekin. Egunkariak, gainera, hezkuntza-IAko komunitateetan egunero partekatzen dena jasotzen du.',
     weekButton: 'Ikusi azken astea',
+    diaryButton: 'Ireki egunkaria',
     oldNewsletters: 'Aurreko buletinak, 2026ko azaroa arte',
     botEyebrow: 'Taldeko kideentzat',
     botTitle: 'Galdetu Bot de IA Educativa-ri',
@@ -448,7 +446,7 @@ const translations = {
     bot3: 'Klase, jarduera edo errubrika bat prestatzen laguntzen dizu, taldeetan partekatutakoarekin.',
     bot4: 'Zure baliabideak biltegira gehitzen ditu, eta /misrecursos-ekin aldatzen uzten dizu.',
     guidesTitle: 'Hasteko gidak',
-    guidesSubtitle: 'Artikuluak eta eskuliburuak, gaztelaniaz, lehen urratsak egiteko eta sakontzeko.',
+    guidesSubtitle: 'Artikuluak, gaztelaniaz, lehen urratsak egiteko eta sakontzeko.',
     g1Title: 'Hezkuntza-tresnak IArekin sortzea: irakasleentzako gida',
     g1Desc:
       'Jokoak, fitxa interaktiboak edo galdetegiak Gemini, ChatGPT, Claude edo Qwen-ekin, programatzen jakin gabe, eta nola partekatu.',
@@ -458,8 +456,6 @@ const translations = {
     g3Title: 'Nola aktibatu IA hezkuntza-baliabideetan',
     g3Desc:
       'IAko txatbotak zure material digitaletan integratzea, hala nola Moodle, eXeLearning edo Google Sites.',
-    g4Title: 'Vibe Coding Hezitzailearen eskuliburua',
-    g4Desc: 'Aplikazioak nola sortu, non argitaratu eta gehiagori buruzko artikuluen pasarteak.',
     communityTitle: 'Komunitate ireki eta kolaboratiboa',
     communitySubtitle:
       'Teknologia eta hezkuntza maite dituzten beste pertsona batzuekin konektatzen gara.',
@@ -555,6 +551,7 @@ const translations = {
     weekDesc:
       "The highlights of the group's week, with a podcast and a video made from the conversations. The diary also gathers what is shared every day in the educational AI communities.",
     weekButton: 'See the latest week',
+    diaryButton: 'Open the diary',
     oldNewsletters: 'Previous newsletters, up to November 2026',
     botEyebrow: 'For group members',
     botTitle: 'Ask the Bot de IA Educativa',
@@ -566,7 +563,7 @@ const translations = {
     bot3: 'Helps you prepare a lesson, an activity or a rubric with what has been shared in the groups.',
     bot4: 'Adds your resources to the repository and lets you change them with /misrecursos.',
     guidesTitle: 'Guides to get started',
-    guidesSubtitle: 'Articles and manuals, in Spanish, to take the first steps and go deeper.',
+    guidesSubtitle: 'Articles, in Spanish, to take the first steps and go deeper.',
     g1Title: 'Creating educational tools with AI: a guide for teachers',
     g1Desc:
       'Games, interactive worksheets or quizzes with Gemini, ChatGPT, Claude or Qwen, without coding, and how to share them.',
@@ -576,8 +573,6 @@ const translations = {
     g3Title: 'How to activate AI in educational resources',
     g3Desc:
       'Integrating AI chatbots into your digital materials, such as Moodle, eXeLearning or Google Sites.',
-    g4Title: 'Educational Vibe Coding Manual',
-    g4Desc: 'Excerpts from articles on how to create apps, where to publish them and more.',
     communityTitle: 'An open and collaborative community',
     communitySubtitle: 'We connect with other people passionate about technology and education.',
     card1Title: 'Telegram group',

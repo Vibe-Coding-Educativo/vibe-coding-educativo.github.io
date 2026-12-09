@@ -500,6 +500,7 @@ h1 {
 }
 
 .ficha-icono {
+    flex: none;
     display: grid;
     place-items: center;
     width: 52px;
@@ -811,6 +812,19 @@ html[data-theme="dark"] .guias .icono {
     font-size: .95rem;
 }
 
+/* Tres guías: una sola fila en el ordenador */
+.guias-tres {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 960px) {
+    .guias-tres {
+        grid-template-columns: 1fr;
+        max-width: 640px;
+        margin-inline: auto;
+    }
+}
+
 /* Comunidad */
 .tres-fichas {
     display: grid;
@@ -1017,7 +1031,8 @@ html[data-theme="dark"] .guias .icono {
         flex-direction: column;
     }
 
-    .portada .boton {
+    .portada .boton,
+    .botones .boton {
         width: 100%;
     }
 

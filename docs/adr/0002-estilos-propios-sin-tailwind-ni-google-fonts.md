@@ -1,6 +1,6 @@
 # 2. Estilos propios sin Tailwind ni Google Fonts
 
-Fecha: 2026-12-09 · Estado: propuesto
+Fecha: 2026-12-09 · Estado: aceptado
 
 ## Contexto
 
