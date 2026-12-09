@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  Vibe Coding Educativo – página principal de la comunidad
+  SPDX-License-Identifier: GPL-3.0-only (código; ver LICENSE.txt)
+  Contenidos: CC BY-SA 4.0 (ver LICENSE-CONTENIDOS)
+-->
+<html lang="es" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="privPageTitle">Privacidad · Vibe Coding Educativo</title>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#1d2b4a">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <!-- El tema sigue al del sistema; lo elegido con el botón vale mientras el sistema no cambie (ADR 0003) -->
+    <script src="assets/tema.js"></script>
+        <link rel="stylesheet" href="assets/styles.css?v=1.7.0">
+</head>
+
+<body>
+    <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+        <!-- Iconos de Lucide (ISC) -->
+        <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    </svg>
+
+    <a class="saltar" href="#contenido" data-lang="skip">Ir al contenido</a>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-fila">
+            <a href="./" class="marca">
+                <img src="assets/escudo.webp" alt="" width="40" height="40">
+                <span data-lang="groupName">Vibe Coding Educativo</span>
+            </a>
+            <div class="mandos">
+                <label class="idioma" data-lang-attr="title:langLabel" title="Idioma">
+                    <svg class="icono" aria-hidden="true"><use href="#i-globe"/></svg>
+                    <span class="idioma-nombre" aria-hidden="true">Español</span>
+                    <span class="idioma-codigo" aria-hidden="true">es</span>
+                    <select id="idioma" data-lang-attr="aria-label:langLabel" aria-label="Idioma">
+                        <option value="es">Español</option>
+                        <option value="ca">Català</option>
+                        <option value="gl">Galego</option>
+                        <option value="eu">Euskara</option>
+                        <option value="en">English</option>
+                    </select>
+                </label>
+                <button id="btn-tema" class="boton-icono" type="button" aria-label="Cambia al tema oscuro" title="Cambia al tema oscuro">
+                    <svg class="icono" aria-hidden="true"><use href="#i-moon"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="contenido" class="contenedor">
+        <article class="pagina-texto">
+            <h1 data-lang="privTitle">Privacidad</h1>
+            <p data-lang="privP1"></p>
+            <p data-lang="privP2"></p>
+            <p data-lang="privP3"></p>
+            <p data-lang="privP4"></p>
+            <p class="fecha" data-lang="privUpdated"></p>
+            <p><a class="enlace" href="./"><svg class="icono" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg><span data-lang="backHome">Volver a la portada</span></a></p>
+        </article>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <p class="pie-lema" data-lang="footerTitle">Participa, comparte, aprende y programa con propósito y vibe.</p>
+            <a class="boton boton-principal" href="https://t.me/vceduca" target="_blank" rel="noopener noreferrer">
+                <svg class="icono" aria-hidden="true"><use href="#i-send"/></svg><span data-lang="joinConversation">Únete a la conversación</span>
+            </a>
+            <p class="pie-datos">
+                © 2026 <a href="https://bilateria.org" target="_blank" rel="noopener noreferrer">Juan José de Haro</a>
+                · <span data-lang="contentLicense">Contenidos:</span> <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+                · <span data-lang="codeLicense">Código:</span> <a href="LICENSE.txt" target="_blank">GPL v3</a>
+                · <a href="privacidad.html" aria-current="page" data-lang="privacy">Privacidad</a>
+                · <a href="https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/releases/tag/v1.7" target="_blank" rel="noopener noreferrer"><span data-lang="version">Versión</span> 1.7</a>
+            </p>
+            <p class="pie-ia" data-lang="aiNote">Hecha con la ayuda de Claude (Anthropic) en diciembre de 2026.</p>
+        </div>
+    </footer>
+
+    <script src="assets/main.js?v=1.7.0"></script>
+</body>
+
+</html>

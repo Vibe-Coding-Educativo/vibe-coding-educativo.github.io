@@ -1,68 +1,47 @@
 # Página Principal de Vibe Coding Educativo
 
-Este repositorio contiene el código fuente de la página web principal del proyecto **Vibe Coding Educativo**. Esta página sirve como punto de entrada para la comunidad, presentando su filosofía y dirigiendo a los usuarios a los diferentes recursos disponibles.
+Este repositorio contiene la página principal de la comunidad **Vibe Coding Educativo**: la puerta de entrada que explica qué es y lleva a sus piezas (el grupo de Telegram, el repositorio de recursos, el bot, el diario y las guías).
 
-## Descripción del proyecto
+## Qué hay en la página
 
-La página web es una "landing page" estática diseñada para ser atractiva, informativa y fácil de navegar. Su objetivo es:
+1. **Presentación** de la comunidad y enlace al grupo de Telegram.
+2. **La guía «Vibe coding responsable»**, destacada.
+3. **Qué es el vibe coding educativo**, en cuatro pasos.
+4. **El repositorio de recursos** y su **campus en 3D**.
+5. **Cada semana, en el Diario de IA Educativa**, con los boletines anteriores.
+6. **El Bot de IA Educativa**, que responde por privado a quien forma parte del grupo.
+7. **Guías** para empezar y **la comunidad**.
 
-1.  **Explicar** qué es el Vibe Coding Educativo.
-2.  **Conectar** a los usuarios con la comunidad en Telegram.
-3.  **Mostrar** los recursos principales, como la galería de aplicaciones, el manual y el boletín semanal.
-4.  **Ofrecer** una experiencia de usuario agradable y accesible en múltiples idiomas.
+## Características
 
-## Características principales
+* En cinco idiomas: castellano, català, galego, euskara e inglés.
+* Tema claro u oscuro: al abrir, el del sistema; con un botón para cambiarlo.
+* Sin dependencias externas ni datos de quien la visita: estilos propios, la
+  tipografía Lexend servida desde la propia web y ninguna analítica. Ver
+  `privacidad.html`.
+* Accesible (revisada con axe-core) y adaptada a móvil y tableta.
+* Imagen propia para redes sociales.
 
-* **Diseño moderno y adaptable**: La interfaz utiliza Tailwind CSS para ser completamente responsive y visualmente atractiva en cualquier dispositivo.
-* **Soporte multi-idioma**: La página incluye traducciones en español, catalán, gallego, euskera e inglés, gestionadas dinámicamente con JavaScript.
-* **Navegación fluida**: Uso de "scroll-smooth" para un desplazamiento suave entre las secciones.
-* **Componentes interactivos**: Tarjetas con efectos `hover`, botones con transiciones y un menú de navegación adaptable para móviles.
-* **Cero dependencias externas complejas**: Construida con HTML, CSS (vía CDN) y JavaScript puro, lo que la hace ligera y fácil de desplegar.
+## Estructura
 
-## Tecnologías utilizadas
-
-* **HTML5**: Para la estructura semántica del contenido.
-* **Tailwind CSS**: Para todo el diseño y los estilos, cargado a través de su CDN.
-* **JavaScript (Vanilla)**: Para la interactividad, el menú móvil y la gestión del sistema de traducciones.
-
-## Estructura del proyecto
-
-El sitio es estático y se sirve tal cual (GitHub Pages). Archivos principales:
-
-* `index.html`: estructura de la página y contenido principal.
-* `assets/styles.css`: estilos propios complementarios a Tailwind (incluye variantes para modo oscuro).
-* `assets/main.js`: lógica de i18n, menú móvil y utilidades.
-
-Notas:
-- Tailwind CSS se carga desde CDN y está configurado con `darkMode: 'class'`.
-- El modo oscuro es automático (según el sistema) y reacciona a los cambios de `prefers-color-scheme` sin recargar.
-
-## Sistema de traducción
-
-El soporte multi‑idioma se maneja en `assets/main.js` mediante un objeto `translations` y atributos `data-lang` en el HTML.
-
-- Idiomas: `es`, `ca`, `gl`, `eu`, `en`.
-- La función `setLanguage` actualiza todo el contenido marcado con `data-lang`.
-- La elección se persiste en `localStorage` (`vibeLang`).
+Ver `AGENTS.md`. El porqué de cada decisión está en `docs/adr/`.
 
 ## Desarrollo local
 
-- Servir: `python3 -m http.server 8080` y abrir `http://localhost:8080`.
-- Comprobaciones manuales: navegación móvil, cambio de idioma, contraste en claro/oscuro.
+```bash
+python3 -m http.server 8765
+```
 
-## Versiones y descargas
+y abrir <http://localhost:8765>.
 
-Versiones estables:
+## Versiones
 
-- v1.1 (código): https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/tree/v1.1
-- v1.1 (ZIP): https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/archive/refs/tags/v1.1.zip
-- Notas v1.1: https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/releases/tag/v1.1
-
-Versiones anteriores:
-
-- v1.0 (código): https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/tree/v1.0
-- v1.0 (ZIP): https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/archive/refs/tags/v1.0.zip
-- Notas v1.0: https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/releases/tag/v1.0
+- v1.7 (09-12-2026): portada renovada. Estilos propios sin Tailwind ni Google
+  Fonts, botón de tema, el bot en lugar del agente de NotebookLM, cada semana en
+  el Diario de IA Educativa, el campus en 3D, guías nuevas, página de
+  privacidad e imagen para redes. Notas:
+  https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/releases/tag/v1.7
+- Anteriores: https://github.com/Vibe-Coding-Educativo/vibe-coding-educativo.github.io/tags
 
 ## Autor
 
@@ -71,7 +50,9 @@ Versiones anteriores:
 ## Licencia
 
 - Código (HTML/CSS/JS): **GPL v3.0**. Ver `LICENSE.txt`.
-- Contenidos educativos (textos, ejercicios, vídeos, imágenes): “Esta obra está bajo licencia CC BY-SA 4.0” https://creativecommons.org/licenses/by-sa/4.0/
+- Contenidos (textos e imágenes propias): **CC BY-SA 4.0**. Ver `LICENSE-CONTENIDOS`.
+- Tipografía Lexend: SIL Open Font License 1.1 (`assets/fuentes/OFL.txt`).
+  Iconos: Lucide, licencia ISC.
 
 Notas:
 - CC no es adecuada para software; por eso el código usa GPL v3.

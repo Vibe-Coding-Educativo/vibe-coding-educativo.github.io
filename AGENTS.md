@@ -1,35 +1,50 @@
-# Repository Guidelines
+# AGENTS.md
 
-## Project Structure & Module Organization
-- Root site: `index.html` (HTML, Tailwind via CDN, inline CSS/JS).
-- Assets: `favicon.ico`, `vibe_coding_educativo.png`.
-- Docs: `README.md`, this `AGENTS.md`.
-- No build system or package manifest; the site is static and served as-is (GitHub Pages).
+Página principal de la comunidad Vibe Coding Educativo
+(<https://vibe-coding-educativo.github.io/>). Estática, servida tal cual por
+GitHub Pages, sin paso de construcción ni dependencias externas.
 
-## Build, Test, and Development Commands
-- Serve locally: `python3 -m http.server 8080` then open `http://localhost:8080`.
-- Quick check (no server): open `index.html` directly in the browser, but some features behave more reliably over HTTP.
-- Optional formatting (if you use Prettier): `npx prettier --write index.html`.
+## Archivos
 
-## Coding Style & Naming Conventions
-- Indentation: 4 spaces; keep lines readable (<120 chars when possible).
-- HTML: use semantic tags (`header`, `nav`, `section`, `footer`).
-- Classes/IDs: kebab-case (e.g., `section-bg-even`, `main-nav`).
-- Tailwind: prefer utility classes; add minimal custom CSS inside the existing `<style>` block.
-- i18n: all translatable text should use `data-lang` attributes; add corresponding keys in the `translations` object in the script.
+- `index.html`: la portada. `privacidad.html`: la política de privacidad,
+  enlazada en el pie.
+- `assets/styles.css`: todos los estilos, con variables para los temas claro
+  y oscuro (`html[data-theme="dark"]`). Sin Tailwind ni Google Fonts (ADR 0002).
+- `assets/main.js`: los textos en cinco idiomas (objeto `translations`), el
+  selector de idioma, el menú del móvil y el rótulo del botón de tema.
+- `assets/tema.js`: el tema; se carga en el `<head>` (ADR 0003).
+- `assets/fuentes/`: Lexend (OFL), la misma que usa el campus.
+- `assets/escudo.webp`, `campus.webp`, `repositorio.webp`: imágenes de la
+  página. `assets/redes.jpg`: la de redes sociales, que se rehace con
+  `node herramientas/redes.js` desde `herramientas/redes.html` (ADR 0005).
+- `vibe_coding_educativo.png` y `favicon.ico`: se quedan en la raíz porque los
+  enlazan otras webs.
+- `docs/adr/`: el porqué de cada decisión. Se crean con `nuevo-adr "Título"`.
 
-## Testing Guidelines
-- Manual checks on desktop and mobile widths:
-  - Language switch updates all `data-lang` elements and persists in `localStorage`.
-  - Mobile menu toggles correctly and links scroll smoothly to sections.
-  - External links open in a new tab and images load.
-- Visual pass for contrast and focus states on interactive elements.
+## Al cambiar la página
 
-## Commit & Pull Request Guidelines
-- Commits: write clear, imperative messages (English or Spanish). Prefer a short scope, e.g., `i18n: add eu strings`, `ui: improve hero spacing`, `docs: update README`.
-- PRs: include a concise description, screenshots/GIFs for UI changes, steps to validate locally, and linked issues if applicable.
-- Keep PRs small and focused; note any i18n keys added/removed.
+- Todo texto visible lleva `data-lang="clave"` (o `data-lang-attr` para
+  atributos) y su clave en los cinco idiomas de `main.js`: castellano,
+  català, galego, euskara e inglés (ADR 0001). Se traduce en el mismo cambio.
+- Lo que la portada cuenta de otras piezas (el bot, el diario, el repositorio,
+  el campus) tiene que coincidir con lo que hacen hoy (ADR 0004).
+- Nada que cargue recursos de terceros ni recoja datos de quien visita la web;
+  si cambia lo que se guarda en el navegador, se cambia también
+  `privacidad.html`.
+- Al publicar una versión: número en el pie de las dos páginas, `?v=` de los
+  recursos, etiqueta `vX.Y` y notas en GitHub, y fila en el README.
 
-## Security & Configuration Tips
-- Site uses Tailwind and Google Fonts from CDNs. For offline/self-hosting scenarios, consider bundling assets locally.
-- Avoid introducing third-party scripts without review. Keep external links `rel="noopener noreferrer"` when `target="_blank"`.
+## Probar
+
+```bash
+python3 -m http.server 8765
+probar-web http://localhost:8765/ -t ambos -c
+probar-web http://localhost:8765/privacidad.html -d escritorio,movil -t ambos
+```
+
+Además, axe-core sin fallos en las dos páginas, también en el móvil.
+
+## Commits
+
+Mensajes claros en imperativo, en castellano o inglés, con un ámbito corto
+(`ui:`, `i18n:`, `docs:`).
