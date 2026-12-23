@@ -572,6 +572,16 @@ html[data-theme="dark"] .ficha-icono-ambar {
     margin-top: 24px;
 }
 
+/* La guía para empezar: imagen apaisada, y pegada a la siguiente */
+.franja-inicio {
+    padding-bottom: 0;
+}
+
+.ficha-inicio .ficha-guia-imagen img {
+    width: clamp(240px, 34vw, 400px);
+    height: auto;
+}
+
 /* Qué es: texto y pasos */
 .que-es-rejilla {
     display: grid;

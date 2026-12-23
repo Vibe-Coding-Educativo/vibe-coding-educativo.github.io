@@ -5,7 +5,7 @@ Este repositorio contiene la página principal de la comunidad **Vibe Coding Edu
 ## Qué hay en la página
 
 1. **Presentación** de la comunidad y enlace al grupo de Telegram.
-2. **La guía «Vibe coding responsable»**, destacada.
+2. **Las guías «Vibe coding en marcha»**, para empezar, **y «Vibe coding responsable»**, destacadas.
 3. **Qué es el vibe coding educativo**, en cuatro pasos.
 4. **El repositorio de recursos** y su **campus en 3D**.
 5. **Cada semana, en el Diario de IA Educativa**, con los boletines anteriores.
@@ -36,6 +36,7 @@ y abrir <http://localhost:8765>.
 
 ## Versiones
 
+- v1.8 (23-12-2026): la guía «Vibe coding en marcha», destacada para empezar.
 - v1.7 (09-12-2026): portada renovada. Estilos propios sin Tailwind ni Google
   Fonts, botón de tema, el bot en lugar del agente de NotebookLM, cada semana en
   el Diario de IA Educativa, el campus en 3D, guías nuevas, página de
