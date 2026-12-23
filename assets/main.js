@@ -44,7 +44,7 @@ const translations = {
     joinTelegram: 'Únete al grupo',
     viewResources: 'Explora los recursos',
     logoAlt: 'Escudo de Vibe Coding Educativo: una pantalla sonriente con auriculares',
-    startImgAlt: 'Portada de la guía, con un camino de cuatro pasos según la experiencia de cada persona',
+    startImgAlt: 'Portada de la guía, con un camino de cinco pasos según la experiencia de cada persona',
     startBadge: 'Para empezar',
     startDesc:
       'Una guía práctica, por pasos, para crear una aplicación educativa desde el primer día, aunque nunca lo hayas hecho. Incluye prompts para copiar, doce ideas que puedes probar, dónde publicar y qué hacer si algo falla. Se revisa cada semana.',
@@ -166,7 +166,7 @@ const translations = {
     joinTelegram: 'Uneix-te al grup',
     viewResources: 'Explora els recursos',
     logoAlt: 'Escut de Vibe Coding Educatiu: una pantalla somrient amb auriculars',
-    startImgAlt: "Portada de la guia, amb un camí de quatre passos segons l'experiència de cada persona",
+    startImgAlt: "Portada de la guia, amb un camí de cinc passos segons l'experiència de cada persona",
     startBadge: 'Per començar',
     startDesc:
       'Una guia pràctica, per passos, per crear una aplicació educativa des del primer dia, encara que no ho hagis fet mai. Inclou prompts per copiar, dotze idees que pots provar, on publicar i què fer si alguna cosa falla. Es revisa cada setmana.',
@@ -288,7 +288,7 @@ const translations = {
     joinTelegram: 'Únete ao grupo',
     viewResources: 'Explora os recursos',
     logoAlt: 'Escudo de Vibe Coding Educativo: unha pantalla sorrinte con auriculares',
-    startImgAlt: 'Portada da guía, cun camiño de catro pasos segundo a experiencia de cada persoa',
+    startImgAlt: 'Portada da guía, cun camiño de cinco pasos segundo a experiencia de cada persoa',
     startBadge: 'Para comezar',
     startDesc:
       'Unha guía práctica, por pasos, para crear unha aplicación educativa desde o primeiro día, aínda que nunca o fixeses. Inclúe prompts para copiar, doce ideas que podes probar, onde publicar e que facer se algo falla. Revísase cada semana.',
@@ -410,7 +410,7 @@ const translations = {
     joinTelegram: 'Batu taldera',
     viewResources: 'Arakatu baliabideak',
     logoAlt: 'Vibe Coding Hezitzailearen armarria: entzungailuak dituen pantaila irribarretsu bat',
-    startImgAlt: 'Gidaren azala, bakoitzaren esperientziaren araberako lau urratseko bide batekin',
+    startImgAlt: 'Gidaren azala, bakoitzaren esperientziaren araberako bost urratseko bide batekin',
     startBadge: 'Hasteko',
     startDesc:
       'Gida praktikoa, urratsez urrats, hezkuntza-aplikazio bat lehen egunetik sortzeko, inoiz egin ez baduzu ere. Kopiatzeko promptak, probatu ditzakezun hamabi ideia, non argitaratu eta zerbait gaizki badoa zer egin biltzen ditu. Astero berrikusten da.',
@@ -532,7 +532,7 @@ const translations = {
     joinTelegram: 'Join the group',
     viewResources: 'Explore the resources',
     logoAlt: 'Educational Vibe Coding badge: a smiling screen wearing headphones',
-    startImgAlt: "Home page of the guide, with a path of four steps according to each person's experience",
+    startImgAlt: "Home page of the guide, with a path of five steps according to each person's experience",
     startBadge: 'Getting started',
     startDesc:
       'A practical, step-by-step guide to creating an educational app from day one, even if you have never done it before. It includes prompts to copy, twelve ideas you can try, where to publish and what to do if something goes wrong. It is reviewed every week.',
