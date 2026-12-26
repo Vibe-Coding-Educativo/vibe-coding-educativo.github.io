@@ -40,7 +40,7 @@ const translations = {
     heroEyebrow: 'Comunidad de docentes en Telegram',
     heroTitle: 'Programa con propósito y vibe',
     heroSubtitle:
-      'Docentes que crean aplicaciones educativas conversando con la inteligencia artificial, sin necesidad de saber programar. Aquí compartimos lo que hacemos, resolvemos dudas y aprendemos en comunidad.',
+      'Docentes que crean recursos educativos conversando con la inteligencia artificial, sin necesidad de saber programar. Aquí compartimos lo que hacemos, resolvemos dudas y aprendemos en comunidad.',
     joinTelegram: 'Únete al grupo',
     viewResources: 'Explora los recursos',
     logoAlt: 'Escudo de Vibe Coding Educativo: una pantalla sonriente con auriculares',
@@ -59,7 +59,7 @@ const translations = {
     whatIsSubtitle:
       'Programar conversando: describes la herramienta que necesitas y la IA escribe el código.',
     whatIsContent:
-      '<p><strong>Vibe Coding Educativo</strong> es un grupo y una forma de trabajar centrada en crear aplicaciones para la enseñanza mediante <em>vibe coding</em>: programar con <strong>lenguaje natural</strong>, con la ayuda de modelos de inteligencia artificial.</p><p>Es un espacio para compartir aplicaciones, resolver dudas técnicas y profundizar en el uso didáctico de esta forma de programar. No hace falta saber programar: si tienes una idea para una herramienta educativa, aquí puedes aprender a hacerla realidad.</p><blockquote>«Es hacer programas a través de la IA. Le dices lo que quieres y lo hace.» <cite>Juanjo de Haro</cite></blockquote>',
+      '<p><strong>Vibe Coding Educativo</strong> es un grupo y una forma de trabajar centrada en crear recursos para la enseñanza mediante <em>vibe coding</em>: programar con <strong>lenguaje natural</strong>, con la ayuda de modelos de inteligencia artificial.</p><p>Es un espacio para compartir recursos, resolver dudas técnicas y profundizar en el uso didáctico de esta forma de programar. No hace falta saber programar: si tienes una idea para una herramienta educativa, aquí puedes aprender a hacerla realidad.</p><blockquote>«Es hacer programas a través de la IA. Le dices lo que quieres y lo hace.» <cite>Juanjo de Haro</cite></blockquote>',
     step1Title: 'Describe la idea',
     step1Desc: 'Cuéntale a la IA, con tus palabras, qué necesitas para tu clase.',
     step2Title: 'La IA la programa',
@@ -162,7 +162,7 @@ const translations = {
     heroEyebrow: 'Comunitat de docents a Telegram',
     heroTitle: 'Programa amb propòsit i vibe',
     heroSubtitle:
-      'Docents que creen aplicacions educatives conversant amb la intel·ligència artificial, sense necessitat de saber programar. Aquí compartim el que fem, resolem dubtes i aprenem en comunitat.',
+      'Docents que creen recursos educatius conversant amb la intel·ligència artificial, sense necessitat de saber programar. Aquí compartim el que fem, resolem dubtes i aprenem en comunitat.',
     joinTelegram: 'Uneix-te al grup',
     viewResources: 'Explora els recursos',
     logoAlt: 'Escut de Vibe Coding Educatiu: una pantalla somrient amb auriculars',
@@ -181,7 +181,7 @@ const translations = {
     whatIsSubtitle:
       "Programar conversant: descrius l'eina que necessites i la IA n'escriu el codi.",
     whatIsContent:
-      "<p><strong>Vibe Coding Educatiu</strong> és un grup i una manera de treballar centrada a crear aplicacions per a l'ensenyament mitjançant <em>vibe coding</em>: programar amb <strong>llenguatge natural</strong>, amb l'ajuda de models d'intel·ligència artificial.</p><p>És un espai per compartir aplicacions, resoldre dubtes tècnics i aprofundir en l'ús didàctic d'aquesta manera de programar. No cal saber programar: si tens una idea per a una eina educativa, aquí pots aprendre a fer-la realitat.</p><blockquote>«És fer programes a través de la IA. Li dius el que vols i ho fa.» <cite>Juanjo de Haro</cite></blockquote>",
+      "<p><strong>Vibe Coding Educatiu</strong> és un grup i una manera de treballar centrada a crear recursos per a l'ensenyament mitjançant <em>vibe coding</em>: programar amb <strong>llenguatge natural</strong>, amb l'ajuda de models d'intel·ligència artificial.</p><p>És un espai per compartir recursos, resoldre dubtes tècnics i aprofundir en l'ús didàctic d'aquesta manera de programar. No cal saber programar: si tens una idea per a una eina educativa, aquí pots aprendre a fer-la realitat.</p><blockquote>«És fer programes a través de la IA. Li dius el que vols i ho fa.» <cite>Juanjo de Haro</cite></blockquote>",
     step1Title: 'Descriu la idea',
     step1Desc: 'Explica a la IA, amb les teves paraules, què necessites per a la teva classe.',
     step2Title: 'La IA la programa',
@@ -284,7 +284,7 @@ const translations = {
     heroEyebrow: 'Comunidade de docentes en Telegram',
     heroTitle: 'Programa con propósito e vibe',
     heroSubtitle:
-      'Docentes que crean aplicacións educativas conversando coa intelixencia artificial, sen necesidade de saber programar. Aquí compartimos o que facemos, resolvemos dúbidas e aprendemos en comunidade.',
+      'Docentes que crean recursos educativos conversando coa intelixencia artificial, sen necesidade de saber programar. Aquí compartimos o que facemos, resolvemos dúbidas e aprendemos en comunidade.',
     joinTelegram: 'Únete ao grupo',
     viewResources: 'Explora os recursos',
     logoAlt: 'Escudo de Vibe Coding Educativo: unha pantalla sorrinte con auriculares',
@@ -303,7 +303,7 @@ const translations = {
     whatIsSubtitle:
       'Programar conversando: describes a ferramenta que necesitas e a IA escribe o código.',
     whatIsContent:
-      '<p><strong>Vibe Coding Educativo</strong> é un grupo e unha forma de traballar centrada en crear aplicacións para o ensino mediante <em>vibe coding</em>: programar con <strong>linguaxe natural</strong>, coa axuda de modelos de intelixencia artificial.</p><p>É un espazo para compartir aplicacións, resolver dúbidas técnicas e profundar no uso didáctico desta forma de programar. Non fai falla saber programar: se tes unha idea para unha ferramenta educativa, aquí podes aprender a facela realidade.</p><blockquote>«É facer programas a través da IA. Dislle o que queres e faino.» <cite>Juanjo de Haro</cite></blockquote>',
+      '<p><strong>Vibe Coding Educativo</strong> é un grupo e unha forma de traballar centrada en crear recursos para o ensino mediante <em>vibe coding</em>: programar con <strong>linguaxe natural</strong>, coa axuda de modelos de intelixencia artificial.</p><p>É un espazo para compartir recursos, resolver dúbidas técnicas e profundar no uso didáctico desta forma de programar. Non fai falla saber programar: se tes unha idea para unha ferramenta educativa, aquí podes aprender a facela realidade.</p><blockquote>«É facer programas a través da IA. Dislle o que queres e faino.» <cite>Juanjo de Haro</cite></blockquote>',
     step1Title: 'Describe a idea',
     step1Desc: 'Cóntalle á IA, coas túas palabras, que necesitas para a túa clase.',
     step2Title: 'A IA prográmaa',
@@ -406,7 +406,7 @@ const translations = {
     heroEyebrow: 'Irakasleen komunitatea Telegramen',
     heroTitle: 'Programatu helburu eta viberekin',
     heroSubtitle:
-      'Adimen artifizialarekin solasean hezkuntza-aplikazioak sortzen dituzten irakasleak, programatzen jakin beharrik gabe. Hemen egiten duguna partekatzen dugu, zalantzak argitzen ditugu eta komunitatean ikasten dugu.',
+      'Adimen artifizialarekin solasean hezkuntza-baliabideak sortzen dituzten irakasleak, programatzen jakin beharrik gabe. Hemen egiten duguna partekatzen dugu, zalantzak argitzen ditugu eta komunitatean ikasten dugu.',
     joinTelegram: 'Batu taldera',
     viewResources: 'Arakatu baliabideak',
     logoAlt: 'Vibe Coding Hezitzailearen armarria: entzungailuak dituen pantaila irribarretsu bat',
@@ -425,7 +425,7 @@ const translations = {
     whatIsSubtitle:
       'Solasean programatzea: behar duzun tresna deskribatzen duzu, eta IAk idazten du kodea.',
     whatIsContent:
-      '<p><strong>Vibe Coding Hezitzailea</strong> irakaskuntzarako aplikazioak <em>vibe coding</em> bidez sortzera bideratutako talde bat eta lan egiteko modu bat da: <strong>hizkuntza naturalarekin</strong> programatzea, adimen artifizialeko ereduen laguntzaz.</p><p>Aplikazioak partekatzeko, zalantza teknikoak argitzeko eta programatzeko modu honen erabilera didaktikoan sakontzeko gunea da. Ez da beharrezkoa programatzen jakitea: tresna hezitzaile baterako ideia bat baduzu, hemen errealitate bihurtzen ikas dezakezu.</p><blockquote>«Programak IAren bidez egitea da. Zer nahi duzun esaten diozu eta berak egiten du.» <cite>Juanjo de Haro</cite></blockquote>',
+      '<p><strong>Vibe Coding Hezitzailea</strong> irakaskuntzarako baliabideak <em>vibe coding</em> bidez sortzera bideratutako talde bat eta lan egiteko modu bat da: <strong>hizkuntza naturalarekin</strong> programatzea, adimen artifizialeko ereduen laguntzaz.</p><p>Baliabideak partekatzeko, zalantza teknikoak argitzeko eta programatzeko modu honen erabilera didaktikoan sakontzeko gunea da. Ez da beharrezkoa programatzen jakitea: tresna hezitzaile baterako ideia bat baduzu, hemen errealitate bihurtzen ikas dezakezu.</p><blockquote>«Programak IAren bidez egitea da. Zer nahi duzun esaten diozu eta berak egiten du.» <cite>Juanjo de Haro</cite></blockquote>',
     step1Title: 'Deskribatu ideia',
     step1Desc: 'Kontatu IAri, zure hitzekin, zer behar duzun zure klaserako.',
     step2Title: 'IAk programatzen du',
@@ -528,7 +528,7 @@ const translations = {
     heroEyebrow: 'A community of teachers on Telegram',
     heroTitle: 'Code with purpose and vibe',
     heroSubtitle:
-      'Teachers who create educational apps by talking with artificial intelligence, with no need to know how to code. Here we share what we make, solve doubts and learn as a community.',
+      'Teachers who create educational resources by talking with artificial intelligence, with no need to know how to code. Here we share what we make, solve doubts and learn as a community.',
     joinTelegram: 'Join the group',
     viewResources: 'Explore the resources',
     logoAlt: 'Educational Vibe Coding badge: a smiling screen wearing headphones',
@@ -547,7 +547,7 @@ const translations = {
     whatIsSubtitle:
       'Coding by conversation: you describe the tool you need and the AI writes the code.',
     whatIsContent:
-      '<p><strong>Educational Vibe Coding</strong> is a group and a way of working focused on creating applications for teaching through <em>vibe coding</em>: programming in <strong>natural language</strong>, with the help of artificial intelligence models.</p><p>It is a space to share applications, solve technical questions and explore the teaching uses of this way of programming. You don\'t need to know how to code: if you have an idea for an educational tool, here you can learn to make it real.</p><blockquote>“It\'s about making programs through AI. You tell it what you want, and it does it.” <cite>Juanjo de Haro</cite></blockquote>',
+      '<p><strong>Educational Vibe Coding</strong> is a group and a way of working focused on creating resources for teaching through <em>vibe coding</em>: programming in <strong>natural language</strong>, with the help of artificial intelligence models.</p><p>It is a space to share resources, solve technical questions and explore the teaching uses of this way of programming. You don\'t need to know how to code: if you have an idea for an educational tool, here you can learn to make it real.</p><blockquote>“It\'s about making programs through AI. You tell it what you want, and it does it.” <cite>Juanjo de Haro</cite></blockquote>',
     step1Title: 'Describe the idea',
     step1Desc: 'Tell the AI, in your own words, what you need for your class.',
     step2Title: 'The AI codes it',
